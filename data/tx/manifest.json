@@ -1,0 +1,32 @@
+{
+  "built_at": "2026-12-05 03:02:57 UTC",
+  "geography": "theoelections precincts_2024 (9,712 units); EPSG:3083; GeoParquet, coordinates rounded to 1 cm",
+  "key": "id = theo precinct key (CNTYVTD, character); row = theo feature order",
+  "sources": {
+    "theo_p24": "theoelections.com /data/results/precincts_2024/all.cols.gz",
+    "tlc26_xwalk_hu": "2018-2024 down-ballot from precinct_extra_races_tlc26.csv (TLC 2026 precincts), moved to 2024 units by 2020-block housing-unit weights; see xwalk_tlc26_to_p24.parquet",
+    "theo26_xwalk_hu": "2026 races from theo_precincts_2026.csv (TLC 2026 precincts, Freestone excluded), same crosswalk"
+  },
+  "files": {
+    "districts.parquet": {
+      "bytes": 104027,
+      "md5": "c811334f5ff6e7d17d9a12b75e8901ff"
+    },
+    "precincts.parquet": {
+      "bytes": 25881815,
+      "md5": "a3643070a73e017a67f3a1f6bcaa6d7f"
+    },
+    "units.parquet": {
+      "bytes": 195614,
+      "md5": "9a65c26317c38a6f82c061a74c530b06"
+    },
+    "votes.parquet": {
+      "bytes": 7983339,
+      "md5": "41632481bec4372b49cc63aee7eac8d6"
+    },
+    "xwalk_tlc26_to_p24.parquet": {
+      "bytes": 102553,
+      "md5": "d12cf95a0feda77142d2551b111c5f4f"
+    }
+  }
+}
