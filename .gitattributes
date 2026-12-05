@@ -19,3 +19,4 @@
 *.prj       binary
 *.cpg       binary
 *.qpj       binary
+*.parquet   binary
